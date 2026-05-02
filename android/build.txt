@@ -1,0 +1,108 @@
+.\gradlew : WARNING: A restricted method 
+in java.lang.System has been called
+At line:1 char:32
++ cd android ; .\gradlew clean ; 
+.\gradlew assembleDebug 2>&1 | Out-Fil ...
++                                
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecifie 
+   d: (WARNING: A rest...has been called  
+  :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComma 
+   ndError
+ 
+WARNING: java.lang.System::load has been 
+called by net.rubygrapefruit.platform.inte
+rnal.NativeLibraryLoader in an unnamed 
+module (file:/C:/Users/ramsa/.gradle/wrapp
+er/dists/gradle-8.8-all/6gdy1pgp427xkqcjbx
+w3ylt6h/gradle-8.8/lib/native-platform-0.2
+2-milestone-26.jar)
+WARNING: Use 
+--enable-native-access=ALL-UNNAMED to 
+avoid a warning for callers in this module
+WARNING: Restricted methods will be 
+blocked in a future release unless native 
+access is enabled
+
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* Where:
+Script 'E:\HumanityAI_Phases18to21 (2)\Hum
+anityAI_Phases18to21\HumanityAI\node_modul
+es\expo-modules-autolinking\scripts\androi
+d\autolinking_implementation.gradle' 
+line: 408
+
+* What went wrong:
+A problem occurred evaluating project 
+':expo'.
+> A problem occurred configuring project 
+':expo-av'.
+   > com.android.builder.errors.EvalIssueE
+xception: SDK location not found. Define 
+a valid SDK location with an ANDROID_HOME 
+environment variable or by setting the 
+sdk.dir path in your project's local 
+properties file at 
+'E:\HumanityAI_Phases18to21 (2)\HumanityAI
+_Phases18to21\HumanityAI\android\local.pro
+perties'.
+
+* Try:
+> Run with --stacktrace option to get the 
+stack trace.
+> Run with --info or --debug option to 
+get more log output.
+> Run with --scan to get full insights.
+> Get more help at 
+https://help.gradle.org.
+==========================================
+====================================
+
+2: Task failed with an exception.
+-----------
+* Where:
+Script 'E:\HumanityAI_Phases18to21 (2)\Hum
+anityAI_Phases18to21\HumanityAI\node_modul
+es\expo-modules-core\android\ExpoModulesCo
+rePlugin.gradle' line: 85
+
+* What went wrong:
+A problem occurred configuring project 
+':expo'.
+> Could not get unknown property 
+'release' for SoftwareComponent container 
+of type org.gradle.api.internal.component.
+DefaultSoftwareComponentContainer.
+
+* Try:
+> Run with --stacktrace option to get the 
+stack trace.
+> Run with --info or --debug option to 
+get more log output.
+> Run with --scan to get full insights.
+> Get more help at 
+https://help.gradle.org.
+==========================================
+====================================
+
+BUILD FAILED in 10s
+10 actionable tasks: 2 executed, 8 up-to-date
