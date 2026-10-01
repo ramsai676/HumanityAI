@@ -6,3 +6,7 @@ dist/
 google-services.json
 builds.json
 eas*.json
+
+# local build logs
+server_url.txt
+build_list.txt

@@ -1,4 +1,14 @@
-# HumanityAI
+<!-- header:start -->
+<p align="center">
+  <img src=".github/banner.png" alt="HumanityAI: One AI companion for well-being: chat, mood tracking, a scam scanner and voice control in 8 languages." width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/-TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
+
+<!-- header:end -->
+
 ### A Unified AI Ecosystem for Human Well-Being
 *React Native (Expo) · Google Gemini · OpenAI Whisper · Android Native*
 
